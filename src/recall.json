@@ -1,0 +1,1118 @@
+[
+  {
+    "id": "clf-1.1-1",
+    "key": "1.1",
+    "front": "Traffic doubles and the team moves to a larger server. Which kind of scaling is this?",
+    "back": "Vertical scaling changes the size of a machine. Adding more machines would be horizontal scaling."
+  },
+  {
+    "id": "clf-1.1-2",
+    "key": "1.1",
+    "front": "Why can a flash sale test elasticity twice in one day?",
+    "back": "Capacity has to grow when orders surge and shrink after the sale. Scaling back avoids paying for idle resources."
+  },
+  {
+    "id": "clf-1.1-3",
+    "key": "1.1",
+    "front": "A team creates ten test environments in minutes and deletes them after a trial. What business advantage does this illustrate?",
+    "back": "Agility. A shorter setup cycle makes experiments cheaper and gets feedback to the team sooner."
+  },
+  {
+    "id": "clf-1.1-4",
+    "key": "1.1",
+    "front": "How does high availability differ from fault tolerance?",
+    "back": "High availability limits downtime, often through failover. Fault tolerance aims to keep serving requests without interruption during a failure."
+  },
+  {
+    "id": "clf-1.1-5",
+    "key": "1.1",
+    "front": "Moving workloads to a nearby Region reduces what delay?",
+    "back": "Network latency. Shorter network paths can cut round-trip time for users far from the original Region."
+  },
+  {
+    "id": "clf-1.1-6",
+    "key": "1.1",
+    "front": "Why does on-demand provisioning reduce capacity planning risk?",
+    "back": "Teams can measure demand and adjust as they go, avoiding a large purchase based on a single forecast."
+  },
+  {
+    "id": "clf-1.1-7",
+    "key": "1.1",
+    "front": "Which deployment trait helps a retailer stay online during a data center failure?",
+    "back": "Redundancy across independent failure locations. A second server in the same building still shares the risk of losing that building."
+  },
+  {
+    "id": "clf-1.2-1",
+    "key": "1.2",
+    "front": "Name all six AWS Well-Architected pillars.",
+    "back": "Operational excellence, security, reliability, performance efficiency, cost optimization and sustainability."
+  },
+  {
+    "id": "clf-1.2-2",
+    "key": "1.2",
+    "front": "A review calls for tracing changes and protecting data at every layer. Which pillar drives this?",
+    "back": "Security. The clues are traceability, identity controls and protection of information."
+  },
+  {
+    "id": "clf-1.2-3",
+    "key": "1.2",
+    "front": "Same business outcome, smaller monthly bill. Which pillar is the primary goal?",
+    "back": "Cost optimization. Evaluate the value delivered for each unit of spend."
+  },
+  {
+    "id": "clf-1.2-4",
+    "key": "1.2",
+    "front": "A team measures carbon impact per transaction and removes idle infrastructure. What is the primary pillar?",
+    "back": "Sustainability. Reduced cost may be a secondary benefit, but the measured outcome is environmental impact."
+  },
+  {
+    "id": "clf-1.2-5",
+    "key": "1.2",
+    "front": "A database change cuts query time in half at the same price. Which pillar is most directly improved?",
+    "back": "Performance efficiency. Match resource types and designs to the performance required by the workload."
+  },
+  {
+    "id": "clf-1.2-6",
+    "key": "1.2",
+    "front": "Why practice recovery before a failure?",
+    "back": "Reliability depends on tested recovery paths. A stored backup alone gives no evidence that a restore will meet the time goal."
+  },
+  {
+    "id": "clf-1.2-7",
+    "key": "1.2",
+    "front": "Which AWS tool helps teams conduct a structured architecture review?",
+    "back": "AWS Well-Architected Tool. It records workload reviews, identifies risks and tracks improvements against best practices."
+  },
+  {
+    "id": "clf-1.2-8",
+    "key": "1.2",
+    "front": "Small, reversible deployments and procedures written as code support which pillar?",
+    "back": "Operational excellence. Repeatable procedures reduce mistakes and small changes are easier to undo."
+  },
+  {
+    "id": "clf-1.3-1",
+    "key": "1.3",
+    "front": "Which framework helps evaluate organizational readiness for a cloud transformation?",
+    "back": "AWS Cloud Adoption Framework (AWS CAF). It organizes capabilities across six perspectives."
+  },
+  {
+    "id": "clf-1.3-2",
+    "key": "1.3",
+    "front": "Name the six AWS CAF perspectives.",
+    "back": "Business, people, governance, platform, security and operations."
+  },
+  {
+    "id": "clf-1.3-3",
+    "key": "1.3",
+    "front": "CAF business or governance — which owns tracking cloud investments and risk?",
+    "back": "Governance. The business perspective focuses on delivering value through strategy, products and business outcomes."
+  },
+  {
+    "id": "clf-1.3-4",
+    "key": "1.3",
+    "front": "A company trains employees and redesigns its teams for cloud adoption. Which CAF perspective applies?",
+    "back": "People. This perspective covers culture, skills, leadership and organizational change."
+  },
+  {
+    "id": "clf-1.3-5",
+    "key": "1.3",
+    "front": "Which two CAF perspectives distinguish building shared foundations from keeping services healthy?",
+    "back": "Platform builds and delivers the environment. Operations runs it and manages service health."
+  },
+  {
+    "id": "clf-1.3-6",
+    "key": "1.3",
+    "front": "Which CAF perspective protects confidentiality, integrity and availability?",
+    "back": "Security. It covers capabilities such as identity management, data protection and incident response."
+  },
+  {
+    "id": "clf-1.3-7",
+    "key": "1.3",
+    "front": "What are the seven migration strategies, often called the 7 Rs?",
+    "back": "Retire, retain, rehost, relocate, repurchase, replatform and refactor or re-architect."
+  },
+  {
+    "id": "clf-1.3-8",
+    "key": "1.3",
+    "front": "A monolith becomes event-driven microservices during a move. Which migration strategy applies?",
+    "back": "Refactor or re-architect. The team changes the application's internal design to use cloud capabilities."
+  },
+  {
+    "id": "clf-1.3-9",
+    "key": "1.3",
+    "front": "An entire virtualization environment moves without changing its applications. Which R describes moving the platform as a unit?",
+    "back": "Relocate. Rehosting more often describes moving individual servers or applications without redesign."
+  },
+  {
+    "id": "clf-1.3-10",
+    "key": "1.3",
+    "front": "A team moves from a self-managed database to a compatible managed engine with minor changes. Which R fits?",
+    "back": "Replatform. There is a targeted platform improvement without a full application redesign."
+  },
+  {
+    "id": "clf-1.3-11",
+    "key": "1.3",
+    "front": "Which service provides a central place to track migration progress across tools?",
+    "back": "AWS Migration Hub. It consolidates status across migrations. A transfer service handles the actual data movement."
+  },
+  {
+    "id": "clf-1.3-12",
+    "key": "1.3",
+    "front": "Which service automates online file transfers between on-premises storage and AWS storage?",
+    "back": "AWS DataSync. It moves data to and from services such as S3, EFS and FSx."
+  },
+  {
+    "id": "clf-1.4-1",
+    "key": "1.4",
+    "front": "How does buying servers up front differ from paying for used compute hours?",
+    "back": "An up-front hardware purchase is capital expenditure. Usage charges are typically operating expenditure and vary with consumption."
+  },
+  {
+    "id": "clf-1.4-2",
+    "key": "1.4",
+    "front": "What is a sunk cost in a data center migration decision?",
+    "back": "Money already spent that cannot be recovered. Compare future avoidable costs and remaining commitments when deciding what to move."
+  },
+  {
+    "id": "clf-1.4-3",
+    "key": "1.4",
+    "front": "Which costs can be missed when comparing a server invoice with cloud pricing?",
+    "back": "Power, cooling, facilities, maintenance, staffing, redundancy and spare capacity all affect total cost of ownership."
+  },
+  {
+    "id": "clf-1.4-4",
+    "key": "1.4",
+    "front": "What does BYOL mean and what must be checked before migrating?",
+    "back": "Bring Your Own License. Verify the vendor permits the proposed cloud environment, tenancy and licensing model."
+  },
+  {
+    "id": "clf-1.4-5",
+    "key": "1.4",
+    "front": "What does license included mean for a software image?",
+    "back": "The eligible software license is bundled into the usage price. Compare that price with maintaining a separate eligible license."
+  },
+  {
+    "id": "clf-1.4-6",
+    "key": "1.4",
+    "front": "Why can automatic shutdown reduce a development environment's bill without rightsizing it?",
+    "back": "Shutdown reduces running hours. Rightsizing reduces provisioned capacity. Storage can continue to incur charges while compute is stopped."
+  },
+  {
+    "id": "clf-1.4-7",
+    "key": "1.4",
+    "front": "What is the economic benefit of infrastructure automation beyond faster provisioning?",
+    "back": "It reduces repeated manual work, rework and configuration errors, allowing staff to focus on higher-value tasks."
+  },
+  {
+    "id": "clf-1.4-8",
+    "key": "1.4",
+    "front": "How do economies of scale differ from elasticity?",
+    "back": "Scale economies reduce unit costs through aggregate purchasing and utilization. Elasticity adjusts a workload's resource quantity to demand."
+  },
+  {
+    "id": "clf-2.1-1",
+    "key": "2.1",
+    "front": "An EC2 operating system needs updates. Who patches the host and the guest?",
+    "back": "AWS maintains the underlying host. The customer manages the guest operating system and installed software."
+  },
+  {
+    "id": "clf-2.1-2",
+    "key": "2.1",
+    "front": "How does the patching boundary change when moving a database from EC2 to Amazon RDS?",
+    "back": "AWS handles the underlying operating system and managed database maintenance. The customer retains responsibility for data, access and relevant maintenance choices."
+  },
+  {
+    "id": "clf-2.1-3",
+    "key": "2.1",
+    "front": "A Lambda function uses a vulnerable third-party dependency in its deployment package. Who updates it?",
+    "back": "The customer maintains function code and packaged dependencies. AWS manages the underlying compute infrastructure."
+  },
+  {
+    "id": "clf-2.1-4",
+    "key": "2.1",
+    "front": "Who decides whether a particular S3 object can be read by another account?",
+    "back": "The customer controls access through policies and related settings. AWS operates the storage infrastructure."
+  },
+  {
+    "id": "clf-2.1-5",
+    "key": "2.1",
+    "front": "Who is responsible for the accuracy of a security group rule that allows traffic to an application?",
+    "back": "The customer selects and maintains the rules. AWS runs the underlying filtering infrastructure."
+  },
+  {
+    "id": "clf-2.1-6",
+    "key": "2.1",
+    "front": "Give an example of a shared control in the AWS responsibility model.",
+    "back": "Patch management. AWS patches infrastructure it operates, and customers patch the layers they manage."
+  },
+  {
+    "id": "clf-2.1-7",
+    "key": "2.1",
+    "front": "Does using an AWS service with a compliance certification make the application compliant automatically?",
+    "back": "No. The customer must configure the workload, control data and satisfy the obligations that apply to its use."
+  },
+  {
+    "id": "clf-2.1-8",
+    "key": "2.1",
+    "front": "What remains a customer responsibility even when the entire application runs on managed services?",
+    "back": "Data classification, access decisions, application code and service configuration remain customer responsibilities."
+  },
+  {
+    "id": "clf-2.2-1",
+    "key": "2.2",
+    "front": "How do encryption in transit and encryption at rest differ?",
+    "back": "TLS protects traffic moving between endpoints. At-rest encryption protects stored data such as volumes and objects."
+  },
+  {
+    "id": "clf-2.2-2",
+    "key": "2.2",
+    "front": "A team needs application error logs in a central place. Which service fits?",
+    "back": "Amazon CloudWatch Logs collects and stores logs from applications and supported services. CloudTrail records AWS account activity."
+  },
+  {
+    "id": "clf-2.2-3",
+    "key": "2.2",
+    "front": "Which two services help determine what a resource configuration was yesterday and who changed it?",
+    "back": "AWS Config records configuration history. AWS CloudTrail can identify the principal and API call behind the change."
+  },
+  {
+    "id": "clf-2.2-4",
+    "key": "2.2",
+    "front": "Where can a customer retrieve AWS audit evidence for an external assessor?",
+    "back": "AWS Artifact provides AWS compliance reports and agreements. Customer application logs must be collected separately."
+  },
+  {
+    "id": "clf-2.2-5",
+    "key": "2.2",
+    "front": "What should a company verify before moving regulated records to a new Region?",
+    "back": "Check residency obligations, service availability, applicable compliance programs and where backups or replicas will be stored."
+  },
+  {
+    "id": "clf-2.2-6",
+    "key": "2.2",
+    "front": "What does a service control policy do in AWS Organizations?",
+    "back": "An SCP limits the maximum permissions available to principals in affected member accounts. A separate permission grant is still needed."
+  },
+  {
+    "id": "clf-2.2-7",
+    "key": "2.2",
+    "front": "Which service sets up a governed multi-account landing zone with controls?",
+    "back": "AWS Control Tower builds on services including AWS Organizations to establish and govern a multi-account environment."
+  },
+  {
+    "id": "clf-2.2-8",
+    "key": "2.2",
+    "front": "What is an organizational unit in AWS Organizations?",
+    "back": "A logical group of accounts or nested units. Policies can be applied at the group level to govern accounts together."
+  },
+  {
+    "id": "clf-2.2-9",
+    "key": "2.2",
+    "front": "How do AWS KMS and AWS CloudHSM differ at a high level?",
+    "back": "KMS manages encryption keys through integrated APIs. CloudHSM provides dedicated hardware security modules for customers who need greater control."
+  },
+  {
+    "id": "clf-2.2-10",
+    "key": "2.2",
+    "front": "Where can an organization deliver an ongoing CloudTrail record for long-term retention?",
+    "back": "Configure a trail to deliver log files to an S3 bucket and apply suitable access and retention controls."
+  },
+  {
+    "id": "clf-2.3-1",
+    "key": "2.3",
+    "front": "Which identity is created with a new standalone AWS account and has full initial access?",
+    "back": "The account root user. Protect its email and sign-in credentials, enable MFA and reserve it for tasks that require root access."
+  },
+  {
+    "id": "clf-2.3-2",
+    "key": "2.3",
+    "front": "What is an example of an operation requiring the root user for a standalone account?",
+    "back": "Closing the standalone AWS account. An organization can have different procedures for closing member accounts."
+  },
+  {
+    "id": "clf-2.3-3",
+    "key": "2.3",
+    "front": "How does authentication differ from authorization?",
+    "back": "Authentication establishes who is making a request. Authorization determines whether the requested action is allowed."
+  },
+  {
+    "id": "clf-2.3-4",
+    "key": "2.3",
+    "front": "A workload on EC2 needs access to S3. How should it obtain credentials?",
+    "back": "Attach an IAM role through an instance profile. The workload can use automatically rotated temporary credentials."
+  },
+  {
+    "id": "clf-2.3-5",
+    "key": "2.3",
+    "front": "Which service issues temporary credentials when an IAM role is assumed?",
+    "back": "AWS Security Token Service (AWS STS). Temporary credentials include a session token and expire."
+  },
+  {
+    "id": "clf-2.3-6",
+    "key": "2.3",
+    "front": "How does an IAM group differ from an IAM role?",
+    "back": "A group organizes IAM users for permissions. A role is assumed by a trusted principal to receive temporary credentials."
+  },
+  {
+    "id": "clf-2.3-7",
+    "key": "2.3",
+    "front": "Where do identity-based and resource-based policies attach?",
+    "back": "Identity policies attach to users, groups or roles. Resource policies attach to resources such as S3 buckets and specify principals."
+  },
+  {
+    "id": "clf-2.3-8",
+    "key": "2.3",
+    "front": "An applicable policy allows an action and another explicitly denies it. Which wins?",
+    "back": "An explicit deny overrides an allow. With no applicable allow, the request is denied by default."
+  },
+  {
+    "id": "clf-2.3-9",
+    "key": "2.3",
+    "front": "How do customer managed policies differ from AWS managed policies?",
+    "back": "The customer maintains the content and versions of customer managed policies. AWS maintains AWS managed policies."
+  },
+  {
+    "id": "clf-2.3-10",
+    "key": "2.3",
+    "front": "What does an IAM password policy govern?",
+    "back": "Password requirements for IAM users in an account. It does not set access key rules or the root user's password."
+  },
+  {
+    "id": "clf-2.3-11",
+    "key": "2.3",
+    "front": "Which service stores and can rotate application database credentials?",
+    "back": "AWS Secrets Manager. Applications retrieve secrets at runtime with authorized access."
+  },
+  {
+    "id": "clf-2.3-12",
+    "key": "2.3",
+    "front": "A business wants employees to use an existing identity provider across many AWS accounts. What should it evaluate?",
+    "back": "IAM Identity Center with federation. Employees can use a central sign-in and assigned permission sets."
+  },
+  {
+    "id": "clf-2.4-1",
+    "key": "2.4",
+    "front": "A web app needs to block requests matching a malicious HTTP pattern. Which service applies?",
+    "back": "AWS WAF inspects web requests using web access control lists. Shield focuses on denial-of-service protection."
+  },
+  {
+    "id": "clf-2.4-2",
+    "key": "2.4",
+    "front": "Which service coordinates common firewall policies across an organization?",
+    "back": "AWS Firewall Manager centrally manages supported security policies across accounts and resources."
+  },
+  {
+    "id": "clf-2.4-3",
+    "key": "2.4",
+    "front": "What is the difference between GuardDuty findings and Inspector findings?",
+    "back": "GuardDuty detects suspicious activity. Inspector identifies software vulnerabilities and exposure in supported workloads."
+  },
+  {
+    "id": "clf-2.4-4",
+    "key": "2.4",
+    "front": "A company needs a third-party network appliance billed through AWS. Where can it look?",
+    "back": "AWS Marketplace offers software, data and professional services from external providers."
+  },
+  {
+    "id": "clf-2.4-5",
+    "key": "2.4",
+    "front": "Where can developers find AWS security guidance and announcements about specific issues?",
+    "back": "Use AWS security documentation for implementation guidance and AWS Security Bulletins for published issue notices."
+  },
+  {
+    "id": "clf-2.4-6",
+    "key": "2.4",
+    "front": "Which service manages public TLS certificates for supported AWS integrations?",
+    "back": "AWS Certificate Manager (ACM). It can provision and renew eligible certificates used with integrated services."
+  },
+  {
+    "id": "clf-2.4-7",
+    "key": "2.4",
+    "front": "What service helps aggregate security findings and evaluate a security posture across accounts?",
+    "back": "AWS Security Hub and its posture management capabilities centralize findings and compliance checks across supported sources."
+  },
+  {
+    "id": "clf-3.1-1",
+    "key": "3.1",
+    "front": "An administrator needs to inspect a resource once from a browser. Which interface is simplest?",
+    "back": "The AWS Management Console offers an interactive interface for individual operations and inspection."
+  },
+  {
+    "id": "clf-3.1-2",
+    "key": "3.1",
+    "front": "A shell script must list resources across Regions. Which tool fits?",
+    "back": "AWS CLI. It sends service API requests from a command line or script."
+  },
+  {
+    "id": "clf-3.1-3",
+    "key": "3.1",
+    "front": "A Python application needs to upload many files during normal operation. What interface fits?",
+    "back": "The AWS SDK for Python (Boto3). SDKs expose service operations inside application code."
+  },
+  {
+    "id": "clf-3.1-4",
+    "key": "3.1",
+    "front": "What is the benefit of storing an infrastructure template in version control?",
+    "back": "Changes can be reviewed and the same environment can be recreated consistently. Manual console steps are harder to reproduce."
+  },
+  {
+    "id": "clf-3.1-5",
+    "key": "3.1",
+    "front": "What is the difference between a CloudFormation template and a stack?",
+    "back": "The template describes the desired infrastructure. A stack is the collection of resources managed from the template."
+  },
+  {
+    "id": "clf-3.1-6",
+    "key": "3.1",
+    "front": "A workload keeps part of its processing in a company data center and uses AWS for the rest. Which deployment model applies?",
+    "back": "Hybrid. It integrates on-premises resources with cloud services."
+  },
+  {
+    "id": "clf-3.1-7",
+    "key": "3.1",
+    "front": "Does deploying to two public AWS Regions make an application hybrid?",
+    "back": "No. Using multiple public cloud Regions is a multi-Region cloud deployment. Hybrid includes another environment such as an on-premises data center."
+  },
+  {
+    "id": "clf-3.1-8",
+    "key": "3.1",
+    "front": "Which service provides a browser-based shell with AWS CLI tools already available?",
+    "back": "AWS CloudShell. It lets an authorized user run commands without setting up a local terminal environment."
+  },
+  {
+    "id": "clf-3.2-1",
+    "key": "3.2",
+    "front": "Can one Availability Zone contain more than one data center?",
+    "back": "Yes. A zone comprises one or more discrete data centers with redundant infrastructure within a Region."
+  },
+  {
+    "id": "clf-3.2-2",
+    "key": "3.2",
+    "front": "What connects the Availability Zones within a Region?",
+    "back": "High-bandwidth, low-latency, redundant networking supports designs that span separate failure locations."
+  },
+  {
+    "id": "clf-3.2-3",
+    "key": "3.2",
+    "front": "A team must tolerate an entire Region becoming unavailable. Is a Multi-AZ deployment in one Region enough?",
+    "back": "No. Prepare a recovery environment and appropriate data replication or backups in another Region."
+  },
+  {
+    "id": "clf-3.2-4",
+    "key": "3.2",
+    "front": "Which four considerations commonly drive Region choice?",
+    "back": "Legal and residency needs, proximity to users, service availability and pricing."
+  },
+  {
+    "id": "clf-3.2-5",
+    "key": "3.2",
+    "front": "What is the difference between an edge location and an Availability Zone?",
+    "back": "An edge location brings services such as content delivery closer to viewers. An AZ is a failure boundary for regional infrastructure."
+  },
+  {
+    "id": "clf-3.2-6",
+    "key": "3.2",
+    "front": "Does creating data in one Region automatically make a copy in every other Region?",
+    "back": "Generally no. For regional services, select replication or backup destinations when cross-Region copies are required."
+  },
+  {
+    "id": "clf-3.2-7",
+    "key": "3.2",
+    "front": "What is recovery point objective compared with recovery time objective?",
+    "back": "RPO limits tolerable data loss measured in time. RTO limits the time needed to restore service."
+  },
+  {
+    "id": "clf-3.2-8",
+    "key": "3.2",
+    "front": "What extends AWS infrastructure to a customer's own premises for local processing?",
+    "back": "AWS Outposts. It supports workloads with local latency or data processing requirements while connecting to a parent Region."
+  },
+  {
+    "id": "clf-3.3-1",
+    "key": "3.3",
+    "front": "Which EC2 instance family category suits CPU-intensive batch processing?",
+    "back": "Compute optimized. The goal is high processing capacity relative to memory."
+  },
+  {
+    "id": "clf-3.3-2",
+    "key": "3.3",
+    "front": "Which EC2 instance category suits a large in-memory database?",
+    "back": "Memory optimized. The workload needs a large amount of RAM relative to compute."
+  },
+  {
+    "id": "clf-3.3-3",
+    "key": "3.3",
+    "front": "Which EC2 category suits intensive local disk access to a large data set?",
+    "back": "Storage optimized. Choose it when local storage throughput or I/O is the limiting factor."
+  },
+  {
+    "id": "clf-3.3-4",
+    "key": "3.3",
+    "front": "Where would a workload that depends on graphics processors fit among EC2 categories?",
+    "back": "Accelerated computing instances use hardware accelerators such as GPUs for specialized work."
+  },
+  {
+    "id": "clf-3.3-5",
+    "key": "3.3",
+    "front": "Which EC2 category is a good starting point for balanced web application needs?",
+    "back": "General purpose instances balance compute, memory and networking resources."
+  },
+  {
+    "id": "clf-3.3-6",
+    "key": "3.3",
+    "front": "How do Amazon ECS and Amazon EKS differ?",
+    "back": "ECS is AWS-native container orchestration. EKS provides managed Kubernetes for teams using its ecosystem and APIs."
+  },
+  {
+    "id": "clf-3.3-7",
+    "key": "3.3",
+    "front": "Where can a team store versioned container images before deploying them?",
+    "back": "Amazon Elastic Container Registry (ECR). An orchestrator can pull images from this registry."
+  },
+  {
+    "id": "clf-3.3-8",
+    "key": "3.3",
+    "front": "Does choosing Fargate replace the need for a container orchestrator?",
+    "back": "No. Fargate supplies serverless compute for containers scheduled through ECS or EKS."
+  },
+  {
+    "id": "clf-3.3-9",
+    "key": "3.3",
+    "front": "What is the division of work between a load balancer and an Auto Scaling group?",
+    "back": "A load balancer distributes traffic across healthy targets. An Auto Scaling group adjusts the number of instances."
+  },
+  {
+    "id": "clf-3.3-10",
+    "key": "3.3",
+    "front": "Which load balancer can route HTTP traffic by host name or URL path?",
+    "back": "Application Load Balancer. Network Load Balancer operates at the transport layer for traffic such as TCP or UDP."
+  },
+  {
+    "id": "clf-3.3-11",
+    "key": "3.3",
+    "front": "When is a long-running container a better fit than a single Lambda invocation?",
+    "back": "When work must run continuously or beyond the function execution limit. A running container can maintain a longer-lived process."
+  },
+  {
+    "id": "clf-3.4-1",
+    "key": "3.4",
+    "front": "Which AWS relational database is compatible with MySQL or PostgreSQL and designed for the cloud?",
+    "back": "Amazon Aurora. It is available through Amazon RDS and uses distributed storage."
+  },
+  {
+    "id": "clf-3.4-2",
+    "key": "3.4",
+    "front": "When would a shopping cart fit DynamoDB better than a relational engine?",
+    "back": "When the application uses predictable key-based lookups at variable scale and has no need for complex joins."
+  },
+  {
+    "id": "clf-3.4-3",
+    "key": "3.4",
+    "front": "A database needs automatic failover. What is a classic RDS Multi-AZ DB instance deployment for?",
+    "back": "High availability. A synchronous standby in another zone can take over if the primary fails."
+  },
+  {
+    "id": "clf-3.4-4",
+    "key": "3.4",
+    "front": "How does a read replica differ from a classic RDS Multi-AZ DB instance standby?",
+    "back": "A read replica serves read traffic and generally replicates asynchronously. The classic standby is for failover."
+  },
+  {
+    "id": "clf-3.4-5",
+    "key": "3.4",
+    "front": "Which service helps move a live database while keeping changes synchronized?",
+    "back": "AWS Database Migration Service (DMS) can perform a full load followed by ongoing change replication for supported engines."
+  },
+  {
+    "id": "clf-3.4-6",
+    "key": "3.4",
+    "front": "What extra task can arise when migrating between different database engines?",
+    "back": "Schema and code conversion. AWS Schema Conversion Tool or DMS Schema Conversion can help adapt incompatible objects."
+  },
+  {
+    "id": "clf-3.4-7",
+    "key": "3.4",
+    "front": "A company needs to traverse relationships among customers and accounts. Which database model fits?",
+    "back": "A graph database such as Amazon Neptune stores vertices and relationships for graph queries."
+  },
+  {
+    "id": "clf-3.4-8",
+    "key": "3.4",
+    "front": "Where should a team run complex reporting aggregations across years of sales history?",
+    "back": "A data warehouse such as Amazon Redshift. It separates analytical work from the transactional database serving orders."
+  },
+  {
+    "id": "clf-3.4-9",
+    "key": "3.4",
+    "front": "What trade-off comes with caching frequent database reads?",
+    "back": "An in-memory cache such as ElastiCache reduces latency and load, but cached values can be stale until refreshed."
+  },
+  {
+    "id": "clf-3.5-1",
+    "key": "3.5",
+    "front": "What makes a subnet public in an Amazon VPC?",
+    "back": "Its route table has a direct route to an internet gateway. An IPv4 instance also needs a public address and permitted traffic to communicate directly."
+  },
+  {
+    "id": "clf-3.5-2",
+    "key": "3.5",
+    "front": "A private IPv4 server must download updates without accepting inbound internet connections. What is a common solution?",
+    "back": "Route outbound internet traffic through a public NAT gateway in a public subnet with internet gateway access."
+  },
+  {
+    "id": "clf-3.5-3",
+    "key": "3.5",
+    "front": "What determines where traffic leaving a subnet is sent?",
+    "back": "The associated route table maps destination address ranges to targets such as gateways."
+  },
+  {
+    "id": "clf-3.5-4",
+    "key": "3.5",
+    "front": "Can a subnet span two Availability Zones?",
+    "back": "No. A VPC is regional, but each subnet belongs to one Availability Zone. Create separate subnets for multiple zones."
+  },
+  {
+    "id": "clf-3.5-5",
+    "key": "3.5",
+    "front": "Which VPC filter supports explicit deny rules?",
+    "back": "Network ACLs support allow and deny rules. Security groups use allow rules only."
+  },
+  {
+    "id": "clf-3.5-6",
+    "key": "3.5",
+    "front": "Which filter requires explicit rules for return traffic?",
+    "back": "Network ACLs are stateless, so both directions must be permitted. Security groups track allowed connections."
+  },
+  {
+    "id": "clf-3.5-7",
+    "key": "3.5",
+    "front": "How does AWS Site-to-Site VPN differ from AWS Direct Connect?",
+    "back": "Site-to-Site VPN can use encrypted tunnels over the internet. Direct Connect provides a dedicated network path and does not imply encryption by default."
+  },
+  {
+    "id": "clf-3.5-8",
+    "key": "3.5",
+    "front": "How can an application reach S3 from a VPC without sending requests through an internet gateway or NAT device?",
+    "back": "Use an S3 gateway VPC endpoint with the relevant route tables and access policies."
+  },
+  {
+    "id": "clf-3.5-9",
+    "key": "3.5",
+    "front": "Which service can register a domain and resolve it to an application endpoint?",
+    "back": "Amazon Route 53 provides domain registration and DNS routing. CloudFront caches and delivers content."
+  },
+  {
+    "id": "clf-3.5-10",
+    "key": "3.5",
+    "front": "When do many VPCs and on-premises networks call for a central routing hub?",
+    "back": "AWS Transit Gateway can connect them through a hub, simplifying a complex mesh of individual connections."
+  },
+  {
+    "id": "clf-3.6-1",
+    "key": "3.6",
+    "front": "Which EC2 storage can lose its data when the instance is stopped or terminated?",
+    "back": "Instance store is temporary storage tied to the host. Use persistent storage for data that must survive those events."
+  },
+  {
+    "id": "clf-3.6-2",
+    "key": "3.6",
+    "front": "Can an EBS volume be attached directly to an instance in a different Availability Zone?",
+    "back": "No. Create a snapshot and restore it as a volume in the destination zone."
+  },
+  {
+    "id": "clf-3.6-3",
+    "key": "3.6",
+    "front": "A Windows team needs shared files using SMB with Active Directory integration. What service fits?",
+    "back": "Amazon FSx for Windows File Server provides managed Windows file storage. EFS uses NFS."
+  },
+  {
+    "id": "clf-3.6-4",
+    "key": "3.6",
+    "front": "How can on-premises NFS clients access objects in S3 while caching frequently used data locally?",
+    "back": "Amazon S3 File Gateway, part of AWS Storage Gateway, provides a local file interface backed by S3."
+  },
+  {
+    "id": "clf-3.6-5",
+    "key": "3.6",
+    "front": "What does an S3 Lifecycle rule automate?",
+    "back": "It can transition eligible objects to different storage classes or expire them based on defined rules."
+  },
+  {
+    "id": "clf-3.6-6",
+    "key": "3.6",
+    "front": "Which S3 feature helps recover an object after an accidental overwrite?",
+    "back": "S3 Versioning preserves multiple versions. Older versions can incur storage charges until removed."
+  },
+  {
+    "id": "clf-3.6-7",
+    "key": "3.6",
+    "front": "Why choose S3 Standard-IA over S3 One Zone-IA for an irreplaceable copy?",
+    "back": "Standard-IA stores data across multiple zones. One Zone-IA is designed for infrequent access where a single-zone loss is acceptable."
+  },
+  {
+    "id": "clf-3.6-8",
+    "key": "3.6",
+    "front": "Which Glacier storage class offers millisecond access to rarely read archives?",
+    "back": "S3 Glacier Instant Retrieval. Flexible Retrieval and Deep Archive involve a restore process for archived objects."
+  },
+  {
+    "id": "clf-3.6-9",
+    "key": "3.6",
+    "front": "Years of records must be kept and retrieval can wait hours. Which S3 archive class prioritizes low storage cost?",
+    "back": "S3 Glacier Deep Archive. Check minimum storage durations and retrieval charges alongside storage price."
+  },
+  {
+    "id": "clf-3.6-10",
+    "key": "3.6",
+    "front": "What does AWS Backup centralize?",
+    "back": "Backup policies, scheduling, retention and monitoring for supported AWS resources across services and accounts."
+  },
+  {
+    "id": "clf-3.6-11",
+    "key": "3.6",
+    "front": "A bucket's objects move unpredictably between hot and cold use. Why choose Intelligent-Tiering?",
+    "back": "It can move eligible objects among access tiers based on observed activity, with a monitoring and automation fee."
+  },
+  {
+    "id": "clf-3.7-1",
+    "key": "3.7",
+    "front": "Which service turns written text into natural-sounding speech?",
+    "back": "Amazon Polly. Amazon Transcribe performs the opposite conversion."
+  },
+  {
+    "id": "clf-3.7-2",
+    "key": "3.7",
+    "front": "A contact center needs a conversational bot that understands voice or text requests. Which service fits?",
+    "back": "Amazon Lex handles conversational interactions and intent recognition."
+  },
+  {
+    "id": "clf-3.7-3",
+    "key": "3.7",
+    "front": "A team needs to detect labels and objects in photographs without training a model. What can it use?",
+    "back": "Amazon Rekognition provides pre-trained image and video analysis."
+  },
+  {
+    "id": "clf-3.7-4",
+    "key": "3.7",
+    "front": "How do Textract and Comprehend handle a scanned document differently?",
+    "back": "Textract extracts printed or handwritten content and structure. Comprehend analyzes text for meaning, entities and sentiment."
+  },
+  {
+    "id": "clf-3.7-5",
+    "key": "3.7",
+    "front": "Which service offers access to foundation models from multiple providers through managed APIs?",
+    "back": "Amazon Bedrock. Teams can build generative AI applications without managing model serving infrastructure."
+  },
+  {
+    "id": "clf-3.7-6",
+    "key": "3.7",
+    "front": "Which service is designed to train and deploy custom machine learning models?",
+    "back": "Amazon SageMaker AI provides managed tools for building, training and deploying models."
+  },
+  {
+    "id": "clf-3.7-7",
+    "key": "3.7",
+    "front": "A team needs a dashboard for business users instead of a SQL query editor. Which AWS offering fits?",
+    "back": "Amazon Quick, including QuickSight business intelligence capabilities, supports visual analysis and dashboards."
+  },
+  {
+    "id": "clf-3.7-8",
+    "key": "3.7",
+    "front": "A continuous stream of device readings needs real-time ingestion. Which service family fits?",
+    "back": "Amazon Kinesis. Kinesis Data Streams accepts streaming records for processing by consumers."
+  },
+  {
+    "id": "clf-3.7-9",
+    "key": "3.7",
+    "front": "What pairs a catalog of data in S3 with SQL queries over that data?",
+    "back": "AWS Glue Data Catalog stores table metadata. Amazon Athena can use it to query the underlying files."
+  },
+  {
+    "id": "clf-3.7-10",
+    "key": "3.7",
+    "front": "Which managed service runs distributed data processing frameworks such as Apache Spark and Hadoop?",
+    "back": "Amazon EMR. It provides managed environments for large-scale processing."
+  },
+  {
+    "id": "clf-3.7-11",
+    "key": "3.7",
+    "front": "Where can an operations team index and search application logs using a managed search engine?",
+    "back": "Amazon OpenSearch Service supports search, log analytics and visualization."
+  },
+  {
+    "id": "clf-3.8-1",
+    "key": "3.8",
+    "front": "A new object should trigger different actions depending on event content. Which service routes events with matching rules?",
+    "back": "Amazon EventBridge routes events from sources to targets according to rules."
+  },
+  {
+    "id": "clf-3.8-2",
+    "key": "3.8",
+    "front": "How can several independent consumers each receive a durable copy of one notification?",
+    "back": "Subscribe a separate SQS queue for each consumer to an SNS topic. Each can then process at its own pace."
+  },
+  {
+    "id": "clf-3.8-3",
+    "key": "3.8",
+    "front": "A retailer needs a cloud contact center for service calls. Which service fits?",
+    "back": "Amazon Connect supports customer interactions, routing and contact center workflows."
+  },
+  {
+    "id": "clf-3.8-4",
+    "key": "3.8",
+    "front": "Which service sends transactional email such as order confirmations?",
+    "back": "Amazon Simple Email Service (SES) is built for email delivery. SNS is a general notification service."
+  },
+  {
+    "id": "clf-3.8-5",
+    "key": "3.8",
+    "front": "Which developer service compiles code and runs automated tests?",
+    "back": "AWS CodeBuild runs build commands and tests in managed build environments."
+  },
+  {
+    "id": "clf-3.8-6",
+    "key": "3.8",
+    "front": "How do AWS CodePipeline and CodeDeploy differ?",
+    "back": "CodePipeline coordinates release stages. CodeDeploy automates application deployments to supported compute targets."
+  },
+  {
+    "id": "clf-3.8-7",
+    "key": "3.8",
+    "front": "A request becomes slow as it crosses several services. Which AWS tool helps trace its path?",
+    "back": "AWS X-Ray helps visualize distributed traces and identify where time is being spent."
+  },
+  {
+    "id": "clf-3.8-8",
+    "key": "3.8",
+    "front": "Which service gives employees a managed cloud desktop?",
+    "back": "Amazon WorkSpaces. A user can access a remote desktop environment from a supported device."
+  },
+  {
+    "id": "clf-3.8-9",
+    "key": "3.8",
+    "front": "Which option streams a particular desktop application without installing it locally?",
+    "back": "Amazon AppStream 2.0, now Amazon WorkSpaces Applications, streams applications to end users."
+  },
+  {
+    "id": "clf-3.8-10",
+    "key": "3.8",
+    "front": "Employees need an isolated browser for internal websites. Which service fits?",
+    "back": "Amazon WorkSpaces Secure Browser provides managed browser sessions for web access."
+  },
+  {
+    "id": "clf-3.8-11",
+    "key": "3.8",
+    "front": "Which service helps a frontend team build and host a web or mobile application connected to cloud resources?",
+    "back": "AWS Amplify provides tools for frontend development, deployment and integration with backend resources."
+  },
+  {
+    "id": "clf-3.8-12",
+    "key": "3.8",
+    "front": "Which service securely connects devices and routes their messages into AWS services?",
+    "back": "AWS IoT Core supports connected devices and messaging protocols such as MQTT."
+  },
+  {
+    "id": "clf-3.8-13",
+    "key": "3.8",
+    "front": "Which service models a sequence of tasks with choices, retries and error handling?",
+    "back": "AWS Step Functions coordinates workflow steps. A queue holds messages for processing without defining the full workflow."
+  },
+  {
+    "id": "clf-4.1-1",
+    "key": "4.1",
+    "front": "How do Savings Plans and Reserved Instances express a commitment differently?",
+    "back": "Savings Plans commit to eligible spend per hour. EC2 Reserved Instances apply discounts to matching instance usage."
+  },
+  {
+    "id": "clf-4.1-2",
+    "key": "4.1",
+    "front": "What commitment lengths are available for standard EC2 Reserved Instances and Savings Plans?",
+    "back": "One or three years. Payment timing can vary independently from the commitment length."
+  },
+  {
+    "id": "clf-4.1-3",
+    "key": "4.1",
+    "front": "When is a Convertible Reserved Instance useful?",
+    "back": "When the organization needs the ability to exchange the reservation for eligible different configurations subject to AWS exchange rules."
+  },
+  {
+    "id": "clf-4.1-4",
+    "key": "4.1",
+    "front": "Which EC2 Reserved Instance scope reserves capacity in a particular Availability Zone?",
+    "back": "A zonal Reserved Instance. A regional reservation provides a billing discount without a capacity reservation."
+  },
+  {
+    "id": "clf-4.1-5",
+    "key": "4.1",
+    "front": "When can an EC2 regional reservation discount apply across sizes?",
+    "back": "Eligible Linux/Unix regional reservations with default tenancy can share a normalized amount of usage across sizes in the same instance family."
+  },
+  {
+    "id": "clf-4.1-6",
+    "key": "4.1",
+    "front": "What if one account has an unused reservation and another account runs a matching instance?",
+    "back": "With discount sharing enabled under consolidated billing, the unused discount can apply to eligible usage in another linked account."
+  },
+  {
+    "id": "clf-4.1-7",
+    "key": "4.1",
+    "front": "How can a company secure EC2 capacity in a specific zone without a long-term discount commitment?",
+    "back": "An On-Demand Capacity Reservation holds matching capacity. The customer pays for reserved capacity even when unused."
+  },
+  {
+    "id": "clf-4.1-8",
+    "key": "4.1",
+    "front": "How do Dedicated Hosts and Dedicated Instances differ?",
+    "back": "Both isolate hardware from other accounts. Dedicated Hosts add host visibility and placement control useful for some licensing models."
+  },
+  {
+    "id": "clf-4.1-9",
+    "key": "4.1",
+    "front": "What type of job is a poor fit for Spot Instances?",
+    "back": "A job that cannot tolerate interruption or resume after capacity is reclaimed. A flexible batch job with checkpoints is a stronger fit."
+  },
+  {
+    "id": "clf-4.1-10",
+    "key": "4.1",
+    "front": "Which direction of internet data transfer is generally free for AWS services?",
+    "back": "Data transfer into AWS from the internet is generally free. Outbound rates depend on service, destination and included allowances."
+  },
+  {
+    "id": "clf-4.1-11",
+    "key": "4.1",
+    "front": "What hidden network cost can appear in a highly available multi-zone architecture?",
+    "back": "Traffic between zones can incur regional transfer charges. Check the services involved because some transfers are exempt."
+  },
+  {
+    "id": "clf-4.1-12",
+    "key": "4.1",
+    "front": "Why might a cheaper storage class increase the total bill?",
+    "back": "Retrieval fees, request charges, minimum duration and object size rules can outweigh the lower monthly storage price."
+  },
+  {
+    "id": "clf-4.2-1",
+    "key": "4.2",
+    "front": "Does assigning a project tag to resources automatically make it available in cost reports?",
+    "back": "Activate the tag for cost allocation in Billing and Cost Management. Allow time for it to appear in reporting."
+  },
+  {
+    "id": "clf-4.2-2",
+    "key": "4.2",
+    "front": "How do AWS-generated cost allocation tags differ from user-defined tags?",
+    "back": "AWS supplies generated tags, such as a creator tag where supported. Customers choose the keys and values for user-defined tags."
+  },
+  {
+    "id": "clf-4.2-3",
+    "key": "4.2",
+    "front": "What does consolidated billing provide to a company with multiple AWS accounts?",
+    "back": "The management account receives a combined bill. Accounts retain individual usage details and may benefit from pooled usage pricing."
+  },
+  {
+    "id": "clf-4.2-4",
+    "key": "4.2",
+    "front": "A team wants to estimate a new architecture before anything is deployed. What inputs are useful?",
+    "back": "Region, resource types, expected hours, storage and transfer volumes. Enter these assumptions in AWS Pricing Calculator."
+  },
+  {
+    "id": "clf-4.2-5",
+    "key": "4.2",
+    "front": "Which tool lets a finance team group historical spend by service and linked account?",
+    "back": "AWS Cost Explorer. Filter and group existing cost and usage data to identify the main contributors."
+  },
+  {
+    "id": "clf-4.2-6",
+    "key": "4.2",
+    "front": "Will a simple AWS Budgets email alert automatically stop running resources?",
+    "back": "No. Configure a supported budget action separately if automation is required. Cost reporting can lag, so a budget is not a hard cap."
+  },
+  {
+    "id": "clf-4.2-7",
+    "key": "4.2",
+    "front": "Which feature flags unusual spend without requiring a manually chosen budget amount for each service?",
+    "back": "AWS Cost Anomaly Detection uses historical behavior to identify unusual spending patterns."
+  },
+  {
+    "id": "clf-4.2-8",
+    "key": "4.2",
+    "front": "A team needs detailed recurring billing records in S3 for its own queries. What should it export?",
+    "back": "AWS Cost and Usage Report data, including CUR 2.0 through AWS Data Exports, for detailed downstream analysis."
+  },
+  {
+    "id": "clf-4.3-1",
+    "key": "4.3",
+    "front": "Where can a customer open and manage account or billing support cases?",
+    "back": "AWS Support Center. Account and billing assistance is available with Basic Support."
+  },
+  {
+    "id": "clf-4.3-2",
+    "key": "4.3",
+    "front": "Does Basic Support provide general technical support cases with engineers?",
+    "back": "No. Basic includes self-service resources and account and billing assistance. Technical case support requires an eligible paid plan."
+  },
+  {
+    "id": "clf-4.3-3",
+    "key": "4.3",
+    "front": "Which paid plan provides around-the-clock access to technical engineers for production workloads?",
+    "back": "AWS Business Support+ is the entry paid option in the current plan lineup. Higher plans also provide technical access."
+  },
+  {
+    "id": "clf-4.3-4",
+    "key": "4.3",
+    "front": "A company wants a designated Technical Account Manager for proactive guidance. Which plan should it evaluate?",
+    "back": "AWS Enterprise Support includes designated TAM guidance. Check the current AWS support comparison for additional options."
+  },
+  {
+    "id": "clf-4.3-5",
+    "key": "4.3",
+    "front": "Which AWS support tier focuses on mission-critical workloads with embedded operational expertise?",
+    "back": "AWS Unified Operations. It builds on enterprise-level support for organizations needing deeper operational engagement."
+  },
+  {
+    "id": "clf-4.3-6",
+    "key": "4.3",
+    "front": "Which resource is suited to searching community answers and asking technical questions?",
+    "back": "AWS re:Post. Use Support Center for private account-specific cases."
+  },
+  {
+    "id": "clf-4.3-7",
+    "key": "4.3",
+    "front": "How do an independent software vendor and a systems integrator typically contribute to a migration?",
+    "back": "An ISV provides software products. A systems integrator helps design, combine and implement solutions for the customer."
+  },
+  {
+    "id": "clf-4.3-8",
+    "key": "4.3",
+    "front": "Where can a company find organizations with validated AWS expertise?",
+    "back": "The AWS Partner Network and AWS Partner Solutions Finder help customers locate partners with relevant capabilities."
+  },
+  {
+    "id": "clf-4.3-9",
+    "key": "4.3",
+    "front": "What can joining the AWS Partner Network offer a provider?",
+    "back": "Access to training, technical resources, business support and opportunities to validate and promote expertise."
+  },
+  {
+    "id": "clf-4.3-10",
+    "key": "4.3",
+    "front": "Who handles reports of abusive activity originating from AWS resources?",
+    "back": "The AWS Trust and Safety team investigates abuse reports submitted through AWS reporting channels."
+  },
+  {
+    "id": "clf-4.3-11",
+    "key": "4.3",
+    "front": "Which interface can feed eligible account-specific service health information into another system?",
+    "back": "The AWS Health API provides programmatic access subject to support plan eligibility. The dashboard provides a human-readable view."
+  },
+  {
+    "id": "clf-4.3-12",
+    "key": "4.3",
+    "front": "Where should a team look for architecture guidance versus precise configuration steps?",
+    "back": "AWS whitepapers and architecture guidance explain design choices. Service user guides and API references document specific operations."
+  },
+  {
+    "id": "clf-4.3-13",
+    "key": "4.3",
+    "front": "How does AWS Professional Services differ from an AWS support case?",
+    "back": "Professional Services provides consulting for initiatives such as migrations. Support cases address individual account or technical issues."
+  }
+]

@@ -1,0 +1,80 @@
+CLF 1.1|A retailer's fleet grows from 12 instances to 90 during a sale. After the sale it automatically **returns to 12 instances**. Which cloud benefit does this demonstrate?|elastic|agile ha scale
+CLF 1.1|A startup can provision a test environment in minutes, run an experiment and discard it. Previously **each new idea waited six weeks** for hardware approval. Which benefit is most directly illustrated?|agile|ha reach scale
+CLF 1.1|An Australian company opens an office in Brazil. It can **launch resources near the new customers** without constructing another facility. Which advantage is it using?|reach|elastic reliable scale
+CLF 1.1|A healthcare portal must keep accepting appointments **if an entire data center loses power**. Which design outcome addresses the requirement?|ha|elastic agile variable
+CLF 1.2|A team deliberately interrupts dependencies in staging, measures recovery times and automates replacement of failed components. Which Well-Architected pillar emphasizes **testing recovery procedures**?|reliable|performance cost sustain
+CLF 1.2|After each incident, operators update a versioned runbook and automate the corrective steps. Which pillar focuses most directly on **continual improvement of operating procedures**?|operations|secure reliable performance
+CLF 1.2|An architect profiles a simulation on different processor families and selects the one that meets **throughput and latency requirements**. Which pillar guides this selection?|performance|operations secure reliable
+CLF 1.2|A company measures energy consumed per completed job and stops processing duplicate datasets. Which pillar targets **environmental impact**?|sustain|performance operations secure
+CLF 1.3|A license expires in five weeks. A compatible application must move to EC2 **without changes to its architecture or source code**. Which migration strategy fits?|rehost|platform refactor repurchase
+CLF 1.3|A company moves from self-managed PostgreSQL to Amazon RDS for PostgreSQL. It changes the connection string but **keeps the current application design**. Which strategy describes the database move?|platform|rehost refactor retire
+CLF 1.3|An insurer will replace its internal customer management application with **a subscription to a commercial SaaS offering**. Which migration strategy is this?|repurchase|rehost platform retain
+CLF 1.3|A migration team must move an active relational database to AWS. The target must **receive source changes during the initial copy** to limit downtime. Which service addresses this directly?|dms|mgn hub sync
+CLF 1.4|A CFO wants to avoid purchasing three years of server capacity in advance. The new plan is to **pay for the hours actually provisioned**. Which economic change is this?|variable|scale reach ha
+CLF 1.4|AWS buys infrastructure in large quantities and distributes fixed costs over many customers. What enables **a lower average unit cost** in this example?|scale|elastic variable agile
+CLF 1.4|An analysis shows development servers use less than 5% of memory and CPU even at peak. They must stay online. Which action directly **reduces unnecessary capacity**?|right|ha reach refactor
+CLF 1.4|A company wants to control spending without sacrificing a delivery target. It compares **total monthly cost per completed order** before and after a change. Which pillar is it evaluating?|cost|performance sustain reliable
+CLF 2.1|A team launches Linux instances using a public AMI. Under shared responsibility, which task remains with **the EC2 customer**?|guest|hyper physical disk
+CLF 2.1|An auditor asks which tasks belong to AWS when a company operates a web application on EC2. Which TWO are **provider responsibilities**?|physical hyper|guest permissions mfa
+CLF 2.1|A legal team stores documents in S3 using default encryption. Which task is still **the company's responsibility**?|permissions|disk hyper physical
+CLF 2.1|A company runs its own database on EC2. Which TWO activities remain **under customer control**?|guest permissions|physical disk hyper
+CLF 2.2|An auditor requests **AWS SOC reports** for the infrastructure provider. Where should the compliance team retrieve these documents?|artifact|trail config advisor
+CLF 2.2|A security group was changed yesterday. The auditor needs the **identity and time of the API request** that made the change. Which service should be queried?|trail|config guard inspector
+CLF 2.2|An administrator needs a **timeline of changes to resource properties** and automatic evaluation against approved settings. Which service should the administrator use?|config|trail watch artifact
+CLF 2.2|A company wants **one management account and a consolidated bill** for its existing AWS accounts. Which service provides this capability directly?|org|sso budgets cur
+CLF 2.2|A security team needs to combine GuardDuty and Inspector findings into **a central view of security posture**. Which service is designed for this?|hubsec|macie trail advisor
+CLF 2.3|Code running on EC2 reads a single S3 prefix. It must obtain AWS credentials **without storing permanent keys on the instance**. What should be assigned through an instance profile?|role|user group scp
+CLF 2.3|An organization uses a corporate identity provider. Employees need **a single portal to access assigned AWS accounts**. Which service fits?|sso|cognito org secrets
+CLF 2.3|A team already has 25 IAM users in one account. They require the same new permissions. What lets the team **attach one policy for all 25 existing users** without changing how they sign in?|group|role user scp
+CLF 2.3|A small business is reviewing human access to its AWS account. Which TWO practices **reduce the risk of unauthorized administrative access**?|mfa least|root user group
+CLF 2.3|A mobile application needs a managed directory so that **customers can register, sign in and receive tokens**. Which option best meets this need?|cognito|sso group role
+CLF 2.4|A storage administrator must identify buckets that contain **personal identifiers inside object contents**. Which service provides managed discovery?|macie|guard inspector config
+CLF 2.4|A company wants managed detection of **unusual API activity associated with compromised credentials**. Which service produces relevant threat findings?|guard|inspector macie artifact
+CLF 2.4|A DevOps team wants to identify **known package vulnerabilities in container images** stored in ECR. Which service should the team use?|inspector|guard waf shield
+CLF 2.4|A web team must deny requests to a particular URI when a specific **HTTP header** is present. Which service can evaluate this at CloudFront?|waf|shield sg acl
+CLF 2.4|An organization needs to centrally manage encryption keys and audit their use. Which service manages the **keys used for envelope encryption**?|kms|secrets acm artifact
+CLF 2.4|An online game requires **enhanced DDoS response support** for eligible public-facing AWS resources. Which offering is designed for this?|shield|waf guard inspector
+CLF 3.1|An engineer wants to create identical networks in three accounts from **one version-controlled YAML template** with managed stack updates. Which option should be used?|cfn|console cli sdk
+CLF 3.1|A developer needs to upload an image to S3 **from inside a Java application** using a supported language library. Which interface should the developer use?|sdk|cli console cfn
+CLF 3.1|An operator has a Bash script and wants to add a command that lists running instances **as JSON in the terminal**. Which tool is most direct?|cli|console cfn sdk
+CLF 3.2|A new application must run in two isolated locations with low-latency links **within the same Region**. Which infrastructure unit should be selected twice?|zone|region edge local
+CLF 3.2|A compliance officer requires that a workload use a particular **geographic area containing multiple Availability Zones**. Which unit is being specified?|region|zone edge vpc
+CLF 3.2|A media company serves the same images worldwide. Where can CloudFront respond to a **cache hit close to the viewer**?|edge|zone region local
+CLF 3.3|A legacy rendering application runs for hours and requires installation of **custom kernel drivers**. Which compute option gives the required control?|ec2|lambda fargate s3
+CLF 3.3|An image processing task runs for five seconds **whenever a photo arrives in S3**. Which service runs the function without a permanently provisioned server?|lambda|ec2 asg alb
+CLF 3.3|A company already uses ECS task definitions. It wants to run the containers **without provisioning worker instances**. Which compute option meets the requirement?|fargate|ec2 eks asg
+CLF 3.3|A platform team must preserve **existing Kubernetes manifests and API tooling** while AWS operates the control plane. Which service should the team choose?|eks|ecs fargate lambda
+CLF 3.3|An application needs a fleet that **adds EC2 instances as utilization rises** and replaces failed instances. Which feature manages the fleet size?|asg|alb nlb watch
+CLF 3.3|A web store must route HTTPS requests across healthy EC2 targets and vary the size of the fleet with traffic. Which TWO services together provide **path-based distribution and dynamic instance count**?|alb asg|nlb cf r53
+CLF 3.4|A finance application requires a **managed MySQL engine with joins and transactions**. Which service is suitable?|rds|ddb redshift cache
+CLF 3.4|A game stores session records by player ID. It needs **serverless key-value access** at high scale. Which database best matches the access pattern?|ddb|rds redshift neptune
+CLF 3.4|Analysts need a managed **columnar data warehouse** for complex joins over years of sales transactions. Which service is intended for this?|redshift|rds ddb cache
+CLF 3.4|A team needs to reduce repeated database reads by **holding frequently requested results in memory**. Which service is designed for that layer?|cache|redshift neptune s3
+CLF 3.5|A company wants to select private IP ranges, create subnets and define route tables. Which service supplies this **logically isolated network**?|vpc|r53 dx cf
+CLF 3.5|A retailer needs **authoritative DNS records** to direct its registered domain to a load balancer. Which service should it configure?|r53|cf ga alb
+CLF 3.5|A publisher wants to reduce origin traffic by **caching HTTP content at edge locations**. Which service meets this requirement?|cf|ga r53 nlb
+CLF 3.5|A data center needs a **dedicated network circuit** to AWS that avoids the public internet. Which service meets this requirement?|dx|vpn peer nat
+CLF 3.5|Which control applies **stateful inbound allow rules to an EC2 network interface** and tracks return traffic automatically?|sg|acl waf igw
+CLF 3.6|A Linux fleet in multiple zones must mount **one shared NFS file system**. Which service meets this requirement?|efs|ebs s3 fsx
+CLF 3.6|A database installed on EC2 needs a persistent **block device in the same zone**. Which storage service should the team attach?|ebs|efs s3 glacier
+CLF 3.6|A company stores millions of PDF documents retrieved through an API by **bucket name and object key**. Which service provides that model?|s3|efs ebs fsx
+CLF 3.6|A company retains records for ten years and can wait up to two days for retrieval. Which class targets **the lowest storage cost for long-lived, almost never accessed records**?|glacier|ia one intelligent
+CLF 3.6|A team's access patterns change unpredictably. Which storage class **automatically moves eligible objects among access tiers** based on use?|intelligent|ia glacier one
+CLF 3.7|A company needs to capture **key-value fields and table cells from scanned invoices**. Which service offers this capability directly?|textract|comprehend rekognition transcribe
+CLF 3.7|A data scientist wants a managed environment to **train a custom classification model using Python scripts** and deploy it as an endpoint. Which service is appropriate?|sagemaker|bedrock comprehend glue
+CLF 3.7|A team wants **on-demand SQL against existing Parquet files in S3** without loading them into a database. Which service is the simplest fit?|athena|glue ddb rds
+CLF 3.7|An analytics team needs to infer file schemas, maintain catalog metadata and run **managed ETL jobs**. Which service provides all three functions?|glue|athena firehose kinesis
+CLF 3.8|An order service must keep work available while consumers are down. Each job should be **pulled by one of several competing workers**. Which service fits?|sqs|sns events states
+CLF 3.8|An operations team needs to publish one alert to a topic and **notify several independent subscribers** including email and queues. Which service should it use?|sns|sqs kinesis states
+CLF 3.8|A workflow must wait for a human approval, retry failed steps and choose a branch. Which service maintains the **state of the workflow**?|states|events sns sqs
+CLF 4.1|A batch job saves checkpoints every minute. It can restart when capacity is reclaimed. Which pricing option **uses discounted spare capacity**?|spot|ondemand reserved host
+CLF 4.1|An application will run for two days and cannot tolerate interruption due to capacity reclamation. Which option avoids a **long-term purchase commitment**?|ondemand|spot reserved plans
+CLF 4.1|A team expects steady hourly spend but will migrate portions of its EC2 workload to **Fargate and Lambda across Regions**. Which discount can follow the eligible usage?|plans|reserved spot host
+CLF 4.1|A vendor license requires visibility of **physical sockets and cores** on the server hosting instances. Which EC2 option should the architect evaluate?|host|reserved plans spot
+CLF 4.2|Before launch, a team wants to **estimate a proposed architecture's monthly charges** from expected usage. Which tool should it use?|calculator|explorer budgets cur
+CLF 4.2|A CFO wants a notification when this month's **forecast exceeds an agreed amount**. Which service provides that alert?|budgets|explorer calculator cur
+CLF 4.2|An analyst wants a built-in interactive chart showing **last quarter's costs grouped by service**. Which tool is most direct?|explorer|budgets cur calculator
+CLF 4.2|A finance team needs **detailed usage line items delivered to S3** for a custom reconciliation process. Which report should it use?|cur|explorer calculator budgets
+CLF 4.3|An operator needs to see whether AWS has scheduled maintenance **affecting specific instances in the account**. Which dashboard should be checked?|health|advisor watch config
+CLF 4.3|A team with appropriate support access wants **best-practice recommendations across cost, performance and security**. Which service supplies these checks?|advisor|health artifact trail
+CLF 4.3|An account owner needs **private assistance with a disputed charge** and must include invoice details. Where should the owner go?|support|repost health artifact

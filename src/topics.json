@@ -1,0 +1,318 @@
+{
+  "ANS": [
+    [
+      "Edge routing and acceleration",
+      "Hybrid DNS resolution",
+      "Choosing a load balancer",
+      "Logging DNS queries",
+      "Direct Connect transit paths",
+      "Building a regional hub"
+    ],
+    [
+      "Private virtual interfaces",
+      "Connecting regional hubs",
+      "Cross-account private DNS",
+      "Address planning with IPAM"
+    ],
+    [
+      "Isolating transit routes",
+      "Tracing network traffic",
+      "Reducing transfer charges"
+    ],
+    [
+      "Inserting inspection appliances",
+      "Inspecting packet payloads",
+      "Encrypted site connectivity"
+    ]
+  ],
+  "AIB": [
+    [
+      "How AI makes predictions",
+      "Matching AI to a business need",
+      "Grounding and prompting"
+    ],
+    [
+      "Defining a success metric",
+      "Calculating the return on AI",
+      "Finding a competitive advantage"
+    ],
+    [
+      "Testing for unfair outcomes",
+      "Governing AI use",
+      "Keeping humans in control"
+    ],
+    [
+      "Assessing AI readiness",
+      "Establishing data rights",
+      "Leading adoption",
+      "Scaling a pilot"
+    ]
+  ],
+  "AIF": [
+    [
+      "Learning from examples",
+      "Choosing an AI approach",
+      "Separating training and test data"
+    ],
+    [
+      "Embeddings and retrieval",
+      "Spotting unsupported answers",
+      "Managed foundation models"
+    ],
+    [
+      "Choosing a foundation model",
+      "Prompting with examples",
+      "When to fine-tune",
+      "Measuring answer quality"
+    ],
+    ["Fairness and oversight", "Explaining model decisions"],
+    ["Protecting model interactions", "Governing training data"]
+  ],
+  "AIP": [
+    [
+      "Offline generation at scale",
+      "Choosing and adapting models",
+      "Preparing source documents",
+      "Designing a vector index",
+      "Improving retrieval quality",
+      "Versioning prompts"
+    ],
+    [
+      "Authorizing agent actions",
+      "Deploying for low latency",
+      "Isolating enterprise knowledge",
+      "Handling throttled API calls",
+      "Orchestrating agent workflows"
+    ],
+    [
+      "Filtering inputs and outputs",
+      "Minimizing sensitive data",
+      "Governing model releases",
+      "Evaluating fairness"
+    ],
+    [
+      "Reducing token costs",
+      "Streaming responses",
+      "Measuring model performance"
+    ],
+    ["Testing answer quality", "Diagnosing retrieval failures"]
+  ],
+  "DEA": [
+    [
+      "Designing a streaming intake",
+      "Incremental ETL with Glue",
+      "Orchestrating parallel jobs",
+      "Handling replay safely"
+    ],
+    [
+      "Choosing a data store",
+      "Sharing table metadata",
+      "Managing object retention",
+      "Evolving event schemas"
+    ],
+    [
+      "Triggering a pipeline",
+      "Reducing query scans",
+      "Diagnosing stream lag",
+      "Validating incoming data"
+    ],
+    [
+      "Authenticating a job",
+      "Filtering rows and columns",
+      "Protecting data in transit",
+      "Preserving audit evidence",
+      "Sharing data privately"
+    ]
+  ],
+  "DVA": [
+    ["Designing for retries", "Tuning Lambda execution", "Writing to DynamoDB"],
+    [
+      "Authorizing applications",
+      "Protecting credentials",
+      "Controlling AI tool use"
+    ],
+    [
+      "Packaging immutable builds",
+      "Testing real integrations",
+      "Releasing a new version"
+    ],
+    [
+      "Tracing slow requests",
+      "Connecting logs and metrics",
+      "Reducing database pressure"
+    ]
+  ],
+  "DOP": [
+    [
+      "Orchestrating releases",
+      "Automating integration tests",
+      "Promoting trusted artifacts",
+      "Controlling rollout speed"
+    ],
+    [
+      "Previewing stack changes",
+      "Deploying across accounts",
+      "Automating runbooks"
+    ],
+    [
+      "Failing over across zones",
+      "Scaling on real demand",
+      "Testing regional recovery"
+    ],
+    ["Centralizing logs", "Investigating errors", "Responding to alarms"],
+    [
+      "Handling failed events",
+      "Automating remediation",
+      "Finding the cause of failures"
+    ],
+    [
+      "Delegating permissions safely",
+      "Automating security updates",
+      "Centralizing security evidence"
+    ]
+  ],
+  "MLA": [
+    [
+      "Preparing data for training",
+      "Preventing data leakage",
+      "Finding quality and bias issues"
+    ],
+    [
+      "Matching models to outcomes",
+      "Tuning on validation data",
+      "Precision and recall"
+    ],
+    [
+      "Choosing an inference endpoint",
+      "Provisioning ML infrastructure",
+      "Gating model releases"
+    ],
+    [
+      "Detecting drift",
+      "Controlling inference spend",
+      "Keeping inference private"
+    ]
+  ],
+  "SCS": [
+    [
+      "Detecting threats",
+      "Centralizing audit trails",
+      "Diagnosing missing evidence"
+    ],
+    ["Testing the response plan", "Containing a compromised host"],
+    [
+      "Securing CloudFront origins",
+      "Patching compute fleets",
+      "Inspecting network traffic"
+    ],
+    ["Federating workforce access", "Evaluating policy boundaries"],
+    [
+      "Verifying endpoint identity",
+      "Controlling data keys",
+      "Rotating application secrets"
+    ],
+    [
+      "Governing member accounts",
+      "Deploying baseline controls",
+      "Evaluating compliance"
+    ]
+  ],
+  "SAA": [
+    [
+      "Designing secure access",
+      "Isolating application tiers",
+      "Controlling access to data"
+    ],
+    ["Decoupling order processing", "Designing for zone outages"],
+    [
+      "Shared and block storage",
+      "Scaling for traffic peaks",
+      "Scaling relational databases",
+      "Routing global traffic",
+      "Ingesting event streams"
+    ],
+    [
+      "Choosing a storage class",
+      "Planning compute commitments",
+      "Right-sizing databases",
+      "Avoiding NAT processing costs"
+    ]
+  ],
+  "SAP": [
+    [
+      "Multi-Region architecture",
+      "Integrating generative AI",
+      "Connecting hybrid networks",
+      "Designing private connectivity",
+      "Modeling connected data"
+    ],
+    [
+      "Cross-account trust",
+      "Designing key policies",
+      "Governing a landing zone",
+      "Retention and audit evidence",
+      "Authorizing AI assistants"
+    ],
+    [
+      "Choosing pricing models",
+      "Optimizing network spend",
+      "Allocating costs by product",
+      "Selecting storage tiers"
+    ],
+    [
+      "Sequencing a migration",
+      "Designing regional recovery",
+      "Maintaining business continuity"
+    ],
+    [
+      "Managing stack changes",
+      "Enforcing release controls",
+      "Tracing production requests",
+      "Automating incident response"
+    ]
+  ],
+  "SOA": [
+    [
+      "Building actionable alarms",
+      "Diagnosing missing metrics",
+      "Reducing database bottlenecks"
+    ],
+    ["Scaling a worker fleet", "Surviving a zone outage", "Verifying backups"],
+    ["Maintaining stacks", "Automating maintenance"],
+    ["Monitoring compliance", "Protecting application data"],
+    [
+      "Optimizing network paths",
+      "Serving private content",
+      "Tracing connectivity failures"
+    ]
+  ],
+  "CLF": [
+    [
+      "Cloud benefits and elasticity",
+      "Well-Architected pillars",
+      "Migration strategies and AWS CAF",
+      "Cloud economics and licensing"
+    ],
+    [
+      "Shared responsibility",
+      "Security, governance and compliance",
+      "Identity and access management",
+      "Security tools and threat detection"
+    ],
+    [
+      "Deployment methods and automation",
+      "Regions, zones and edge locations",
+      "Compute and containers",
+      "Databases and caching",
+      "Networking and connectivity",
+      "Storage and backups",
+      "AI, machine learning and analytics",
+      "Application integration and other services"
+    ],
+    [
+      "Pricing models and commitments",
+      "Billing and cost management",
+      "AWS Support and technical resources"
+    ]
+  ]
+}

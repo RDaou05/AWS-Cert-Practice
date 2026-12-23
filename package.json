@@ -1,0 +1,43 @@
+{
+  "name": "aws-cert-practice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node bank.mjs && node validate.mjs && node project-test.mjs",
+    "test:browser": "node browser-test.mjs && node projects-browser.mjs",
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "bank": "node bank.mjs",
+    "prebuild": "node bank.mjs",
+    "predev": "node bank.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RDaou05/AWS-Cert-Practice.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/RDaou05/AWS-Cert-Practice/issues"
+  },
+  "homepage": "https://github.com/RDaou05/AWS-Cert-Practice#readme",
+  "dependencies": {
+    "@fontsource-variable/geist": "^5.3.1",
+    "@fontsource-variable/geist-mono": "^5.3.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "lucide-react": "^1.94.0",
+    "playwright": "^1.66.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}

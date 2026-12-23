@@ -1,0 +1,418 @@
+{
+  "CLF": [
+    "Launch a ticket shop",
+    "A small venue is selling tickets for a global livestream. Keep the site responsive without running the peak fleet all year.",
+    [
+      "Traffic",
+      "Adjust fleet size automatically as CPU rises.",
+      "asg",
+      "alb",
+      "ec2"
+    ],
+    [
+      "Jobs",
+      "Retain orders for the next available fulfillment worker.",
+      "sqs",
+      "sns",
+      "cf"
+    ],
+    [
+      "Audit",
+      "Identify the operator who changed a policy yesterday.",
+      "trail",
+      "config",
+      "guard"
+    ],
+    [
+      "Spend",
+      "Notify finance if spending is forecast to exceed the budget.",
+      "budgets",
+      "calculator",
+      "explorer"
+    ]
+  ],
+  "ANS": [
+    "Connect a new branch",
+    "A manufacturer needs secure hybrid connectivity, bidirectional name resolution and an audit trail for DNS requests.",
+    [
+      "Connection",
+      "Open the office this week using two encrypted tunnels over existing internet.",
+      "vpn",
+      "dx",
+      "peer"
+    ],
+    [
+      "Corporate queries",
+      "Let corporate DNS resolve records from a private hosted zone.",
+      "inbound",
+      "outbound",
+      "publicvif"
+    ],
+    [
+      "Cloud queries",
+      "Forward requests from EC2 for a corporate suffix to the branch servers.",
+      "outbound",
+      "inbound",
+      "dnszone"
+    ],
+    [
+      "Evidence",
+      "Record queried names and response codes for diagnosis.",
+      "dnslog",
+      "flow",
+      "trail"
+    ]
+  ],
+  "AIB": [
+    "Fund a support copilot",
+    "A support director wants faster responses. Agents handle private account details and must retain final authority over credits.",
+    [
+      "Outcome",
+      "Establish success criteria before running the pilot.",
+      "business",
+      "net",
+      "rollout"
+    ],
+    [
+      "Data",
+      "Confirm permitted use of historical customer messages.",
+      "steward",
+      "registry",
+      "evaluate"
+    ],
+    [
+      "Risk",
+      "Retain final employee control of all credits.",
+      "approval",
+      "guardrails",
+      "temp"
+    ],
+    [
+      "Expansion",
+      "Introduce the tool gradually with local stop conditions.",
+      "rollout",
+      "advantage",
+      "tune"
+    ]
+  ],
+  "AIF": [
+    "Build a call review workflow",
+    "A contact center wants to analyze recorded calls and draft replies using its current policy manual.",
+    [
+      "Audio",
+      "Create a written record of each conversation.",
+      "transcribe",
+      "comprehend",
+      "textract"
+    ],
+    [
+      "Sentiment",
+      "Classify the tone of each transcript using a dedicated text analysis service.",
+      "comprehend",
+      "rekognition",
+      "transcribe"
+    ],
+    [
+      "Context",
+      "Make new policy changes available without retraining.",
+      "rag",
+      "tune",
+      "zero"
+    ],
+    [
+      "Evaluation",
+      "Check that every claim follows from supplied policy excerpts.",
+      "ground",
+      "retrieval",
+      "accuracy"
+    ]
+  ],
+  "AIP": [
+    "Ship a private policy agent",
+    "A knowledge assistant serves multiple customers. Its answers must cite approved policies and its tools can change real records.",
+    [
+      "Ingestion",
+      "Keep each section with its heading and preserve citation fields.",
+      "chunks",
+      "vector",
+      "temp"
+    ],
+    [
+      "Retrieval",
+      "Exclude unauthorized passages before they reach the model.",
+      "metadata",
+      "ground",
+      "redact"
+    ],
+    [
+      "Action",
+      "Enforce customer ownership when a tool is invoked.",
+      "tool",
+      "template",
+      "guardrails"
+    ],
+    [
+      "Operations",
+      "Compare latency and usage by prompt version.",
+      "observe",
+      "retrieval",
+      "registry"
+    ]
+  ],
+  "SAA": [
+    "Design a paid video library",
+    "A subscription platform needs controlled global delivery, durable work queues and a resilient relational writer.",
+    [
+      "Origin",
+      "Block direct access to the S3 REST origin and allow only the CDN.",
+      "oac",
+      "signed",
+      "waf"
+    ],
+    [
+      "Viewer",
+      "Authorize a single object for a fixed time.",
+      "signed",
+      "origin",
+      "invalidate"
+    ],
+    [
+      "Processing",
+      "Let billing and encoding consume independent copies at different speeds.",
+      "fan",
+      "fifo",
+      "visibility"
+    ],
+    [
+      "Storage",
+      "Recover a PostgreSQL writer automatically after zone loss.",
+      "multi",
+      "reader",
+      "pool"
+    ]
+  ],
+  "SAP": [
+    "Consolidate acquired companies",
+    "An enterprise is onboarding subsidiaries with overlapping networks and separate AWS accounts. Maintain governance and recover from regional outages.",
+    [
+      "Governance",
+      "Provision governed accounts with Account Factory.",
+      "tower",
+      "sso",
+      "scp"
+    ],
+    [
+      "Connectivity",
+      "Publish one TCP service across overlapping VPCs without sharing routes.",
+      "pl",
+      "tgw",
+      "peer"
+    ],
+    [
+      "Attribution",
+      "Report charges by subsidiary using existing ownership tags.",
+      "tag",
+      "cur",
+      "org"
+    ],
+    [
+      "Recovery",
+      "Keep a smaller working copy ready to serve in another Region.",
+      "standby",
+      "pilot",
+      "backup"
+    ]
+  ],
+  "SOA": [
+    "Recover an overloaded API",
+    "A flash sale causes timeouts. Alarm data stopped after instance replacement, and the busiest tier runs out of connections.",
+    [
+      "Detection",
+      "Check why the alarm stopped receiving datapoints after the instance ID changed.",
+      "miss",
+      "alarm",
+      "sub"
+    ],
+    [
+      "Triage",
+      "Identify the slow operation in an individual failing request.",
+      "trace",
+      "flow",
+      "aggregate"
+    ],
+    [
+      "Connections",
+      "Allow brief functions to reuse relational database connections.",
+      "pool",
+      "multi",
+      "reader"
+    ],
+    [
+      "Scaling",
+      "Provision EC2 ahead of the known sale start time.",
+      "schedule",
+      "target",
+      "reservation"
+    ]
+  ],
+  "DEA": [
+    "Repair an invoice pipeline",
+    "Nightly files have started arriving late. Duplicate records and missing identifiers are reaching analysts.",
+    [
+      "Ingest",
+      "Track already processed input in a supported Glue job.",
+      "bookmark",
+      "merge",
+      "catalog"
+    ],
+    [
+      "Write",
+      "Ensure replay does not create a second copy of the same transaction.",
+      "merge",
+      "bookmark",
+      "ttl"
+    ],
+    [
+      "Validation",
+      "Stop invalid rows from entering the curated store.",
+      "quality",
+      "compat",
+      "mask"
+    ],
+    [
+      "Access",
+      "Let each analyst query only permitted rows and columns in Athena.",
+      "lake",
+      "catalog",
+      "bucket"
+    ]
+  ],
+  "DVA": [
+    "Make checkout retries safe",
+    "A Lambda consumer reads SQS batches. A slow database causes retries, duplicate writes and repeated processing of good records.",
+    [
+      "Database",
+      "Reject duplicate order IDs even when writes race.",
+      "conditional",
+      "strong",
+      "gsi"
+    ],
+    [
+      "Timeout",
+      "Hide a long-running message until processing completes.",
+      "visibility",
+      "fifo",
+      "dlq"
+    ],
+    [
+      "Batch",
+      "Return failed IDs so successful messages are left alone.",
+      "partial",
+      "reservation",
+      "warm"
+    ],
+    [
+      "Triage",
+      "Move repeatedly failing messages to an isolated queue.",
+      "dlq",
+      "fan",
+      "conditional"
+    ]
+  ],
+  "DOP": [
+    "Stabilize production releases",
+    "A rebuild changed a dependency after staging. The release failed in production and the team wants a repeatable pipeline.",
+    [
+      "Build",
+      "Guarantee that production runs the exact tested package.",
+      "digest",
+      "change",
+      "unit"
+    ],
+    [
+      "Testing",
+      "Exercise deployed permissions against real services in isolation.",
+      "test",
+      "gate",
+      "drift"
+    ],
+    [
+      "Approval",
+      "Pause promotion until the designated reviewer approves.",
+      "gate",
+      "pipe",
+      "registry"
+    ],
+    [
+      "Deployment",
+      "Expose a small fraction to the new Lambda version before the final cutover.",
+      "canary",
+      "linear",
+      "inplace"
+    ]
+  ],
+  "MLA": [
+    "Deploy a fraud classifier",
+    "A risk team has labeled transactions and wants to detect rare fraud on a live payment stream. Actual fraud labels arrive weeks later.",
+    [
+      "Split",
+      "Prevent observations of the same held-out customer from leaking into training.",
+      "split",
+      "mask",
+      "quality"
+    ],
+    [
+      "Evaluation",
+      "Measure the share of real fraud cases that the model detects.",
+      "recall",
+      "precision",
+      "accuracy"
+    ],
+    [
+      "Endpoint",
+      "Provide sustained synchronous inference with strict latency.",
+      "realtime",
+      "async",
+      "batch"
+    ],
+    [
+      "Monitoring",
+      "Detect input drift while waiting for the true outcomes.",
+      "monitor",
+      "labels",
+      "explain"
+    ]
+  ],
+  "SCS": [
+    "Investigate a missing object",
+    "A regulated company is investigating deleted documents. Management events exist but there is no record of object requests.",
+    [
+      "Coverage",
+      "Capture future DeleteObject calls for the protected bucket.",
+      "dataevents",
+      "flow",
+      "integrity"
+    ],
+    [
+      "Evidence",
+      "Detect changes to delivered log files.",
+      "integrity",
+      "aggregate",
+      "dataevents"
+    ],
+    [
+      "Retention",
+      "Block even root from deleting future protected versions during retention.",
+      "lock",
+      "version",
+      "replicate"
+    ],
+    [
+      "Discovery",
+      "Identify personal data in the remaining objects.",
+      "macie",
+      "guard",
+      "inspector"
+    ]
+  ]
+}

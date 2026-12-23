@@ -1,0 +1,122 @@
+elastic|Elasticity|Match provisioned capacity to changing demand|Provision extra resources for a surge and release them when it passes. A design can scale up without ever scaling back down.
+agile|Agility|Shorten the time from idea to experiment|Self-service infrastructure lets teams test an idea in minutes and discard the environment without waiting for procurement.
+ha|High availability|Keep serving through component failures|Independent healthy targets and failover reduce downtime. Adding capacity in the same failure domain still leaves a common dependency.
+reach|Global reach|Deploy closer to customers worldwide|Choosing infrastructure near different populations can shorten network paths and help meet location requirements.
+scale|Economies of scale|Benefit from pooled purchasing power|A provider spreads purchasing and operating costs across many customers and can lower costs per unit.
+variable|Trade capital expense for variable expense|Replace upfront hardware purchases with usage charges|Paying for consumption shifts spending to operating expense. Idle provisioned resources can still incur charges.
+right|Right-size provisioned resources|Reduce consistently unused capacity|Use utilization history and peak demand to choose a suitable size. A discount on an oversized resource still pays for waste.
+cost|Cost optimization|Deliver required outcomes at lower total cost|Measure cost per unit of business value and eliminate unused spend while meeting the workload requirements.
+reliable|Reliability|Recover automatically and test failures|Design around failure domains, rehearse recovery and automate replacement to keep a workload performing its intended function.
+operations|Operational excellence|Improve how teams run workloads|Runbooks, operations as code and learning from incidents make operating procedures repeatable and improve them over time.
+performance|Performance efficiency|Select the right technology for a processing pattern|Measure response and throughput, then choose resource types that meet the workload as requirements change.
+sustain|Sustainability|Minimize environmental impact per unit of work|Measure resource consumption and reduce waste to lower the environmental footprint of a workload.
+secure|Security|Control access and protect information|Apply least privilege, trace actions and protect data in transit and at rest.
+rehost|Rehost|Move servers with minimal changes|A lift-and-shift migration replicates an existing workload onto cloud infrastructure and keeps its architecture largely intact.
+platform|Replatform|Change the platform with limited application changes|Moving to a compatible managed database reduces operational work without redesigning the application.
+refactor|Refactor|Redesign around cloud-native capabilities|Breaking a monolith into independently deployed services changes its architecture and requires engineering effort.
+repurchase|Repurchase|Replace an application with a commercial SaaS product|Moving to a new software product replaces the existing implementation instead of moving its servers.
+retain|Retain|Leave the system where it runs for now|A dependency or restriction may justify keeping the existing environment until a later wave.
+retire|Retire|Decommission an unnecessary workload|Verify dependencies and preservation requirements before removing a redundant system.
+mgn|AWS Application Migration Service|Replicate physical or virtual servers for cutover|Block-level replication and test launches support moving existing server workloads into EC2.
+dms|AWS Database Migration Service|Migrate a live database with ongoing change replication|Full load and change data capture can keep a supported target current while applications continue using the source.
+sync|AWS DataSync|Automate online file transfers to AWS storage|A transfer task moves and verifies files between supported storage locations and can run on a schedule.
+hub|AWS Migration Hub|Track migrations across tools|A central view collects migration progress across applications and servers. The actual replication runs in migration tools.
+guest|Patch the EC2 guest operating system|Maintain software inside a virtual machine|The customer controls the guest image and updates it, including security patches and installed software.
+physical|Control physical access to the data center|Secure the facility perimeter|AWS controls entry to its facilities and operates the physical infrastructure.
+hyper|Patch the underlying hypervisor|Maintain host virtualization|AWS manages the layer that isolates virtual machines on the physical host.
+disk|Replace failed physical storage devices|Maintain physical storage hardware|The provider services physical devices, even when the customer manages data and retention.
+permissions|Set access policies on customer data|Decide which identities may read stored objects|The customer classifies data and controls access even when AWS operates the storage infrastructure.
+trail|AWS CloudTrail|Trace an API call to an identity|Management events record supported control-plane actions, including who made a change and when. Select data events separately for object access.
+config|AWS Config|Track resource state against rules|Configuration history and rule evaluations show when a resource drifted out of compliance and how its properties changed.
+watch|Amazon CloudWatch|Monitor application and resource health|Collect metrics and logs and evaluate thresholds over time. An alarm can notify an operator when utilization stays high.
+artifact|AWS Artifact|Download independent compliance reports|Access AWS audit reports and applicable agreements for due diligence. These describe provider controls rather than your resource state.
+hubsec|AWS Security Hub|Consolidate security findings across accounts|Aggregate findings and evaluate security controls to prioritize posture issues across participating accounts and Regions.
+guard|Amazon GuardDuty|Detect suspicious account or workload activity|Managed threat detection analyzes supported activity sources and generates findings for investigation.
+macie|Amazon Macie|Discover sensitive information in S3 objects|Managed discovery examines supported object content for sensitive data such as personal identifiers.
+inspector|Amazon Inspector|Find vulnerable software packages|Automated vulnerability management scans supported compute workloads and container images for known vulnerabilities.
+waf|AWS WAF|Filter web requests using HTTP properties|Web ACL rules inspect application requests, including paths and headers, for supported resources such as a CloudFront distribution.
+shield|AWS Shield Advanced|Obtain enhanced managed DDoS protection|This paid tier provides additional DDoS visibility and response support for eligible protected resources.
+kms|AWS Key Management Service|Manage encryption keys and cryptographic operations|Key policies control use of managed keys. Applications can request data keys and audit key use.
+secrets|AWS Secrets Manager|Store and rotate application credentials|Retrieve secrets at runtime and schedule supported rotation workflows to avoid embedding database passwords in code.
+acm|AWS Certificate Manager|Provision TLS certificates for integrated endpoints|Attach a managed certificate to a supported endpoint such as an Application Load Balancer to authenticate TLS traffic.
+role|An IAM role with scoped permissions|Give a workload temporary credentials|A trusted principal assumes a role to receive temporary permissions. On EC2, an instance profile makes role credentials available to software.
+user|An IAM user with access keys|Create a long-lived identity in one account|A user can hold persistent credentials. Workloads that can assume roles avoid secret distribution and manual key rotation.
+group|An IAM user group|Manage permissions for a collection of IAM users|Attach policies to a group to give its member users common permissions. A service cannot assume a user group.
+sso|AWS IAM Identity Center|Provide workforce sign-in to several accounts|Assign permission sets to users or groups and connect an external identity source for centralized workforce access.
+cognito|Amazon Cognito user pools|Provide customer sign-up and token-based sign-in|A managed user directory authenticates app users and issues tokens for protected application endpoints.
+org|AWS Organizations|Group accounts and consolidate billing|An organization groups member accounts under a management account and supports governance policies and a consolidated bill.
+scp|A service control policy|Set a permissions ceiling for member accounts|An applicable deny in an SCP blocks affected member principals even if an identity policy allows the operation. SCPs never grant permissions.
+tower|AWS Control Tower|Set up a governed multi-account landing zone|Account Factory and controls standardize account provisioning and governance on top of Organizations.
+mfa|Require multi-factor authentication|Add a second authentication factor|A second factor reduces the risk that a password alone can be used to sign in.
+least|Grant only the actions and resources required|Limit the impact of compromised credentials|Scope permissions to the specific operations and resources that a task needs and remove unused permissions.
+root|Use the account root user for routine administration|Operate with the account owner's identity|Reserve root access for tasks that require it. Routine administration should use delegated access.
+cfn|AWS CloudFormation|Provision a repeatable stack from a template|Declare resources and dependencies in JSON or YAML. A stack manages provisioning, updates and deletion together.
+cli|AWS Command Line Interface|Call AWS operations from shell scripts|The CLI exposes service commands and structured output for interactive use or shell automation.
+sdk|An AWS SDK|Call service APIs from application code|Language-specific libraries handle signing, credential discovery and supported retries inside an application.
+console|AWS Management Console|Manage services through a graphical browser interface|An operator can inspect and configure resources interactively. Manual steps are difficult to reproduce at scale.
+region|An AWS Region|Select a geographic area for workloads|A Region contains multiple isolated Availability Zones. Service support, latency and residency guide the choice.
+zone|An Availability Zone|Place resources in an isolated location inside a Region|One or more discrete data centers provide a failure boundary. A subnet belongs to exactly one such location.
+edge|A CloudFront edge location|Serve cached objects near viewers|A point of presence can answer cache hits without returning to the origin, reducing latency for repeated requests.
+local|An AWS Local Zone|Run supported compute near a specific metro area|This extension of a parent Region places supported resources near a population center for low-latency workloads.
+ec2|Amazon EC2|Control the operating system of a virtual server|Select an image and instance type, install software and maintain the guest. This offers host-level flexibility with additional management work.
+lambda|AWS Lambda|Run short event-triggered functions|AWS operates the runtime infrastructure and scales invocations. Each execution is bounded in time, making this suitable for short independent tasks.
+fargate|AWS Fargate|Run containers without managing worker instances|Provide container images and task resource needs through ECS or EKS while AWS provisions underlying compute.
+eks|Amazon EKS|Use the Kubernetes API on AWS|The managed Kubernetes control plane supports existing Kubernetes manifests and tooling.
+ecs|Amazon ECS|Orchestrate containers with AWS task definitions|An ECS service maintains desired task count. Tasks can run on your instances or on Fargate.
+asg|EC2 Auto Scaling|Adjust instance count and replace unhealthy instances|A scaling group maintains desired capacity within bounds. Policies can change that capacity using utilization or schedules.
+alb|Application Load Balancer|Route HTTP requests by host or path|Listeners evaluate application-layer rules and forward traffic to healthy targets in target groups.
+nlb|Network Load Balancer|Balance TCP or UDP flows with static addresses|Layer 4 listeners forward flows to healthy targets. A static IP per enabled zone supports allowlists.
+rds|Amazon RDS|Run a managed relational database|Supported relational engines provide SQL and transactions while AWS handles infrastructure tasks such as automated backups.
+ddb|Amazon DynamoDB|Serve high-volume key lookups without database servers|Items are distributed by partition key. A suitable key design provides predictable access without relational joins.
+redshift|Amazon Redshift|Analyze large structured datasets in a warehouse|Columnar storage and parallel query processing support complex analytical SQL over large datasets.
+cache|Amazon ElastiCache|Keep frequently read data in memory|An in-memory cache reduces repeated database reads. Plan for expiration, misses and data freshness.
+neptune|Amazon Neptune|Traverse relationships in a graph|Graph queries follow connections among entities, useful for fraud rings or social relationships.
+vpc|Amazon VPC|Define an isolated regional network|Choose address ranges, subnets and routes in a private virtual network within one Region.
+r53|Amazon Route 53|Resolve domain names and apply DNS routing policies|Authoritative records direct clients to endpoints. DNS caching affects how quickly changes take effect.
+cf|Amazon CloudFront|Cache HTTP responses near global users|A distribution caches eligible responses at edge locations and forwards misses to an origin. Cache keys determine which requests can share responses.
+ga|AWS Global Accelerator|Accelerate global TCP or UDP traffic to healthy endpoints|Static anycast addresses give users a common entry point to the AWS backbone without caching objects.
+dx|AWS Direct Connect|Use a dedicated network connection to AWS|A physical connection provides private connectivity and more consistent network behavior. Encryption is a separate design choice.
+vpn|AWS Site-to-Site VPN|Create IPsec tunnels over existing internet connectivity|Connect a customer gateway to AWS with encrypted tunnels without waiting for a dedicated circuit.
+tgw|AWS Transit Gateway|Route transitively between many VPCs and sites|A regional hub uses attachments and route tables for transitive connectivity and segmentation.
+peer|VPC peering|Connect two non-overlapping VPCs directly|Routes between two VPCs use private addresses. Traffic cannot transit a third peer through the connection.
+pl|AWS PrivateLink|Expose one service privately across VPC boundaries|Consumers use interface endpoints to reach an endpoint service without exchanging full network routes. Overlapping VPC address spaces are supported.
+sg|A security group|Apply stateful allow rules to network interfaces|Return traffic for allowed connections is tracked automatically. Explicit deny rules are unavailable.
+acl|A network ACL|Apply ordered allow and deny rules at a subnet boundary|This stateless filter evaluates each direction separately. Return traffic needs a matching rule.
+nat|A public NAT gateway|Provide outbound IPv4 internet access for private clients|A private subnet can route outbound traffic through a NAT gateway in a public subnet. Unsolicited inbound connections cannot use this path.
+igw|An internet gateway|Enable a direct internet route for a public subnet|Attach the gateway to the VPC and route internet traffic to it. Direct IPv4 access also requires a public address and permitted traffic.
+s3|Amazon S3|Store objects under keys in buckets|An API reads or writes objects without attaching a file system. Storage classes and lifecycle rules support long-term retention.
+ebs|Amazon EBS|Attach a persistent block device to an EC2 instance|A volume presents blocks to an instance in its Availability Zone and can host a boot disk or file system.
+efs|Amazon EFS|Mount shared Linux file storage over NFS|Many Linux clients can use a common managed file system with directory and file operations through mount targets.
+fsx|Amazon FSx for Windows File Server|Provide managed Windows SMB shares|Native Windows file protocols and Active Directory integration support shared Windows applications.
+glacier|S3 Glacier Deep Archive|Minimize storage expense for rarely restored archives|This class targets long-lived data with retrieval measured in hours and minimum duration charges.
+ia|S3 Standard-IA|Provide immediate access to infrequently read objects across zones|Lower storage pricing trades against retrieval fees and minimum duration and size charges. No restore job is required.
+intelligent|S3 Intelligent-Tiering|Adapt storage tiers to changing access patterns|Eligible objects move among access tiers based on use. Monitoring charges can apply and optional archive tiers require restoration.
+one|S3 One Zone-IA|Keep infrequent, reproducible objects in one zone|Single-zone storage reduces redundancy. Use it when losing that copy in a zone disaster is acceptable.
+athena|Amazon Athena|Query files in S3 directly with SQL|A serverless SQL engine reads supported formats through table metadata. Partition pruning and columnar formats can reduce bytes scanned.
+glue|AWS Glue|Catalog and transform data for analytics|Crawlers infer schemas and managed jobs perform extraction, transformation and loading.
+kinesis|Amazon Kinesis Data Streams|Retain a replayable stream for independent consumers|Consumers read ordered records within a shard and track their own positions during the retention window.
+firehose|Amazon Data Firehose|Deliver buffered streaming records to a managed destination|A delivery stream batches and optionally transforms records before loading destinations such as S3 without a custom consumer fleet.
+emr|Amazon EMR|Run managed big data frameworks|Run Spark and other distributed processing frameworks with control over runtime and compute choices.
+sagemaker|Amazon SageMaker AI|Train and deploy customized machine learning models|Managed training jobs, model artifacts and inference endpoints support building models from your own data and code.
+bedrock|Amazon Bedrock|Invoke managed foundation models through an API|Use supported foundation models for generation and embeddings without operating inference servers.
+textract|Amazon Textract|Extract form fields and tables from documents|Document analysis identifies structured fields and relationships as well as printed text.
+comprehend|Amazon Comprehend|Identify sentiment and entities in text|Managed language analysis detects entities and sentiment in existing text.
+rekognition|Amazon Rekognition|Recognize objects or scenes in images|Managed vision APIs identify visual labels in images or video.
+transcribe|Amazon Transcribe|Convert speech to written text|Speech recognition produces a text transcript of audio.
+sqs|Amazon SQS|Buffer jobs for competing workers|Consumers pull messages and delete them after success. Visibility timeouts allow redelivery when a worker fails.
+sns|Amazon SNS|Fan out a notification to many subscribers|A topic pushes matching messages to subscribed endpoints. Each subscriber can have its own queue.
+events|Amazon EventBridge|Match incoming events to routing rules|A bus evaluates event patterns and sends matches to configured targets, decoupling producers from consumers.
+states|AWS Step Functions|Orchestrate a sequence of tasks with branching|A state machine tracks steps and can wait, retry, catch errors or execute parallel branches.
+spot|EC2 Spot Instances|Use interruptible spare compute capacity|Discounted spare capacity can be reclaimed. Checkpointed, restartable workloads can tolerate interruptions.
+ondemand|EC2 On-Demand Instances|Run short unpredictable workloads without a commitment|Pay for provisioned compute while running without a term commitment or Spot interruption model.
+plans|Compute Savings Plans|Commit hourly spend across eligible compute services|A one- or three-year spend commitment can discount eligible EC2, Fargate and Lambda usage across Regions.
+reserved|Standard EC2 Reserved Instances|Discount a predictable matching EC2 configuration|A term purchase discounts matching EC2 usage. It does not cover Lambda or Fargate spending.
+host|EC2 Dedicated Hosts|Control physical server placement for licensing|Allocate physical hosts for visibility into sockets and cores and compatible server-bound licenses.
+explorer|AWS Cost Explorer|Investigate historical spending patterns|Filter and group historical costs by service, account or activated cost allocation tag to identify changes in spend.
+budgets|AWS Budgets|Alert on actual or forecast spend thresholds|Choose a budget scope and notification threshold. An alert alone does not stop resources.
+calculator|AWS Pricing Calculator|Model a proposed workload before deployment|Enter planned service configurations and usage to estimate costs without needing a usage history.
+cur|AWS Cost and Usage Report|Export detailed billing line items|Deliver granular usage and charge data to S3 for analysis with your own reporting pipeline.
+health|AWS Health Dashboard|Check events affecting specific account resources|Account-specific events describe relevant AWS incidents, planned changes and affected resources.
+advisor|AWS Trusted Advisor|Review recommendations across AWS best practices|Checks surface potential improvements such as idle resources or service limit risks. Available checks depend on support access.
+support|AWS Support Center|Open an account-specific case with AWS|Submit billing or eligible technical cases privately with request IDs and impact details.
+repost|AWS re:Post|Find community technical guidance|Public questions and answers can help with general troubleshooting without sharing private logs.
